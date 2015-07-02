@@ -3,11 +3,11 @@ Welcome to the spatial_warnings wiki!
 
 # Indicators
 
-### Spatial indicators (spatial_indicators_main.R)
+A generic example for structure of indicators' code.
 
-### Spatial indicators 
+### Spatial indicators [spatial_indicators_main.R](https://github.com/fdschneider/spatial_warnings/blob/master/R/spatial_indicators_main.R)
 
-- [x] calculate patch sizes  (Flo)
+- [x] calculate patch sizes  (Flo) (patchsizedistr_ews.R)
 - [x] largest patch
 - [x] output list of landscape objects (Flo)
 - [ ] documentation on model run output (Flo)
