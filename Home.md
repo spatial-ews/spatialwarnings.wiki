@@ -3,7 +3,8 @@ Welcome to the spatial_warnings wiki!
 
 # Indicators
 
-A generic example for structure of indicators' code.
+A [generic example](https://github.com/fdschneider/spatial_warnings/blob/master/R/indicator_example.R)
+ for structure of indicators' code.
 
 ### Spatial indicators [spatial_indicators_main.R](https://github.com/fdschneider/spatial_warnings/blob/master/R/spatial_indicators_main.R)
 
