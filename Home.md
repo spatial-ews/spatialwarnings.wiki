@@ -3,6 +3,8 @@ Welcome to the spatial_warnings wiki!
 
 # Indicators
 
+### Spatial indicators (spatial_indicators_main.R)
+
 ### Spatial indicators 
 
 - [x] calculate patch sizes  (Flo)
