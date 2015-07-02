@@ -15,7 +15,7 @@ A [generic example](https://github.com/fdschneider/spatial_warnings/blob/master/
 - [ ] fitting of patch sizes (Sumithra)
 - [ ] link function to [spatial indicators package](https://github.com/earlywarningtoolbox/spatial_warnings) (Flo) 
   - [ ] coarse-graining (Sabiha) input = matrix
-  - [x] spectral function
+  - [x] spectral function [rspec_ews.R](https://github.com/fdschneider/spatial_warnings/blob/master/R/rspec_ews.R)
   - [x] correlation function [morancorrelation_ews.R](https://github.com/fdschneider/spatial_warnings/blob/master/R/morancorrelation_ews.R)
   - [x] spatial variance, skewness 
 - [ ] fractal dimension (Sumithra)
