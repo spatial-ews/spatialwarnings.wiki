@@ -8,7 +8,7 @@ A [generic example](https://github.com/fdschneider/spatial_warnings/blob/master/
 
 ### Spatial indicators [spatial_indicators_main.R](https://github.com/fdschneider/spatial_warnings/blob/master/R/spatial_indicators_main.R)
 
-- [x] calculate patch sizes  (Flo) (patchsizedistr_ews.R)
+- [x] calculate patch sizes  (Flo) [ fitpsd.R](https://github.com/fdschneider/spatial_warnings/blob/master/R/fitpsd.R)
 - [x] largest patch
 - [x] output list of landscape objects (Flo)
 - [ ] documentation on model run output (Flo)
